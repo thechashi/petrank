@@ -1,0 +1,9 @@
+data/raw/
+data/processed/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+mlruns/
+PETRANK_5_WEEK_PLAN.md
+aws*
